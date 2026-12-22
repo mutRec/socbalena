@@ -31,7 +31,7 @@ export const TEMES = [
 
 export function obtenirTema() {
   const desat = localStorage.getItem(CLAU);
-  return TEMES.some(t => t.id === desat) ? desat : 'abissal';
+  return TEMES.some(t => t.id === desat) ? desat : 'clar';
 }
 
 export function aplicarTema(id) {
