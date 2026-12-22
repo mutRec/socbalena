@@ -13,11 +13,11 @@ export function renderLogin(el) {
         <img 
           src="../../images/fotojordi.png" 
           alt="Foto de perfil" 
-          style="width:160px; height:160px; border-radius:50%; object-fit:cover; margin-bottom:0.1rem; border: 0px solid #00E5D0; box-shadow: 0 4px 8px rgba(0,0,0,0.15);" 
+          style="width:160px; height:160px; border-radius:50%; object-fit:cover; margin-bottom:0.1rem; border: 0px solid var(--color-cian); box-shadow: var(--shadow-card);" 
         />
 
-        <h1 style="font-family:'Barlow Condensed',sans-serif;font-size:2.2rem;color:#00E5D0;letter-spacing:0.05em;">SócBalena</h1>
-        <p style="color:#7AA3C0;font-size:0.9rem;">Diari de busseig</p>
+        <h1 style="font-family:'Barlow Condensed',sans-serif;font-size:2.2rem;color:var(--color-cian);letter-spacing:0.05em;">SócBalena</h1>
+        <p style="color:var(--color-gris);font-size:0.9rem;">Diari de busseig</p>
       </div>
 
       <div class="card" id="login-card">

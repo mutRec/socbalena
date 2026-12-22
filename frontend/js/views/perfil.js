@@ -1,6 +1,7 @@
 // views/perfil.js
 import { api } from '../api.js';
 import { store, pintarAvatar } from '../app.js';
+import { TEMES, aplicarTema, obtenirTema } from '../tema.js';
 import { obrirConfirmacio } from './confirm-modal.js';
 
 export async function renderPerfil(el) {
@@ -38,6 +39,24 @@ export async function renderPerfil(el) {
 
         <div style="font-size:0.8rem;color:var(--color-gris);margin-top:1.5rem">
           Membre des de: ${new Date(u.creat_a).toLocaleDateString('ca-ES', { day:'2-digit', month:'long', year:'numeric' })}
+        </div>
+      </div>
+
+      <!-- Tema de colors -->
+      <div class="card">
+        <h3 style="margin-bottom:0.4rem">Tema de colors</h3>
+        <p style="font-size:0.8rem;color:var(--color-gris);margin-bottom:1rem">Tria la paleta de l'aplicació. El canvi s'aplica a l'instant i es guarda en aquest navegador.</p>
+        <div id="alert-tema"></div>
+        <div class="selector-temes" id="selector-temes">
+          ${TEMES.map(t => `
+            <button type="button" class="opcio-tema" data-tema="${t.id}">
+              <div class="mostra-temes">${t.mostra.map(c => `<span style="background:${c}"></span>`).join('')}</div>
+              <div class="opcio-tema-cap">
+                <span class="opcio-tema-nom">${t.nom}</span>
+                <span class="opcio-tema-check">✓</span>
+              </div>
+              <span class="opcio-tema-desc">${t.desc}</span>
+            </button>`).join('')}
         </div>
       </div>
 
@@ -128,6 +147,29 @@ export async function renderPerfil(el) {
       }
     });
   };
+
+  // Tema de colors
+  const selectorTemes = el.querySelector('#selector-temes');
+  const alertTema = el.querySelector('#alert-tema');
+
+  function marcarTema() {
+    const actiu = obtenirTema();
+    selectorTemes.querySelectorAll('.opcio-tema').forEach(btn => {
+      const seleccionat = btn.dataset.tema === actiu;
+      btn.classList.toggle('actiu', seleccionat);
+      btn.setAttribute('aria-pressed', String(seleccionat));
+    });
+  }
+  marcarTema();
+
+  selectorTemes.addEventListener('click', (e) => {
+    const btn = e.target.closest('.opcio-tema');
+    if (!btn) return;
+    const tema = aplicarTema(btn.dataset.tema);
+    marcarTema();
+    const nom = TEMES.find(t => t.id === tema)?.nom || tema;
+    alertTema.innerHTML = `<div class="alert alert-ok">✓ Tema «${nom}» aplicat</div>`;
+  });
 
   // Desar nom
   el.querySelector('#btn-desar-nom').onclick = async () => {
