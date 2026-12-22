@@ -78,6 +78,64 @@
   --shadow-sidebar:0 0 30px rgba(18,50,71,0.12);
 }
 
+/* Paleta Blau marí (blaus del mar, fons marí) */
+[data-theme="ocean"] {
+  --color-abiss:    #0A2540;
+  --color-profund:  #0F3357;
+  --color-mitjà:    #164673;
+  --color-superfic: #2A669B;
+  --color-cian:     #4FC3F7;
+  --color-cian-dim: #29B6F6;
+  --color-cian-glow:rgba(79,195,247,0.18);
+  --color-blanc:    #EAF6FF;
+  --color-gris:     #A3CBE8;
+  --color-perill:   #FF8A80;
+  --color-ok:       #5EEAD4;
+  --color-warn:     #FFD54F;
+
+  --color-cian-hover:     #81D4FA;
+  --color-superfic-hover: #3678B0;
+  --color-overlay:        rgba(10,37,64,0.85);
+  --color-perill-suau:    rgba(255,138,128,0.14);
+  --color-ok-suau:        rgba(94,234,212,0.14);
+  --color-warn-suau:      rgba(255,213,79,0.14);
+  --color-galeria-fons:   rgba(10,37,64,0.9);
+
+  --shadow-card:   0 4px 24px rgba(3,16,31,0.45);
+  --shadow-glow:   0 0 20px rgba(79,195,247,0.32);
+  --shadow-modal:  0 20px 60px rgba(3,16,31,0.6);
+  --shadow-sidebar:0 0 30px rgba(3,16,31,0.5);
+}
+
+/* Paleta Pastel (tons suaus) */
+[data-theme="pastel"] {
+  --color-abiss:    #F9F3FB;
+  --color-profund:  #F3EBF7;
+  --color-mitjà:    #FFFFFF;
+  --color-superfic: #DCCCE8;
+  --color-cian:     #7568B0;
+  --color-cian-dim: #A78BD1;
+  --color-cian-glow:rgba(117,104,176,0.12);
+  --color-blanc:    #3B3352;
+  --color-gris:     #7A6F90;
+  --color-perill:   #D9707B;
+  --color-ok:       #4E9E83;
+  --color-warn:     #C48B3B;
+
+  --color-cian-hover:     #5F5396;
+  --color-superfic-hover: #CFBDE0;
+  --color-overlay:        rgba(59,51,82,0.40);
+  --color-perill-suau:    rgba(217,112,123,0.12);
+  --color-ok-suau:        rgba(78,158,131,0.12);
+  --color-warn-suau:      rgba(196,139,59,0.12);
+  --color-galeria-fons:   rgba(255,255,255,0.92);
+
+  --shadow-card:   0 4px 20px rgba(59,51,82,0.08);
+  --shadow-glow:   0 0 18px rgba(117,104,176,0.18);
+  --shadow-modal:  0 20px 60px rgba(59,51,82,0.16);
+  --shadow-sidebar:0 0 30px rgba(59,51,82,0.10);
+}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { font-size: 16px; scroll-behavior: smooth; }

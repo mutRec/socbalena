@@ -14,6 +14,18 @@ export const TEMES = [
     nom: 'Marina clara',
     desc: 'Fons clars i text fosc',
     mostra: ['#E4F0F6', '#FFFFFF', '#00747E', '#123247']
+  },
+  {
+    id: 'ocean',
+    nom: 'Blau marí',
+    desc: 'Blaus del mar amb accents cel',
+    mostra: ['#0A2540', '#164673', '#4FC3F7', '#EAF6FF']
+  },
+  {
+    id: 'pastel',
+    nom: 'Pastel',
+    desc: 'Tons suaus i delicats',
+    mostra: ['#F9F3FB', '#FFFFFF', '#7568B0', '#D9707B']
   }
 ];
 
