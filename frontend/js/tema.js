@@ -36,8 +36,7 @@ export function obtenirTema() {
 
 export function aplicarTema(id) {
   const tema = TEMES.some(t => t.id === id) ? id : 'clar';
-  if (tema === 'clar') delete document.documentElement.dataset.theme;
-  else document.documentElement.dataset.theme = tema;
+  document.documentElement.dataset.theme = tema;
   localStorage.setItem(CLAU, tema);
   return tema;
 }
